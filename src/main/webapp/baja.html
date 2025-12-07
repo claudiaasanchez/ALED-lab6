@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>Gestión hospitalaria</title>
+	<link rel="stylesheet" type="text/css" href="estilos.css">
+</head>
+<body>
+	<header>
+  	<table>
+  		<tr>
+  			<td><img src="logo.png"></img></td>
+  			<td><h1>Gestión hospitalaria</h1></td> 
+  		</tr>
+  	</table>
+  </header>
+
+  <nav>
+    <p><a href="index.html">Inicio</a>
+    <a href="alta">Alta</a>
+    <a href="baja">Baja</a>
+    <a href="consulta">Consulta</a></p>
+  </nav>
+  
+  <section>
+  	<h1>Baja</h1>
+  	<form action="baja" method="POST">
+  	 <table>
+	   <tr>
+		<td>
+		 <select name="paciente">
+		  	<option value="1">Usuario 1</option>
+		  	<option value="2">Usuario 2</option>
+		  	<option value="3">Usuario 3</option>
+		 </select>
+		</td>
+	   </tr>
+	   <tr>
+	    <td><input type="submit" name="enviar"></td>
+	   </tr>
+	   </table>
+	  </form>
+  </section>
+</body>
+</html>
